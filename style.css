@@ -59,3 +59,31 @@ body {
     top: 200px;
     position: relative;
 }
+
+.btn {
+    color: white;
+    border-color: #3b82f6;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    position: relative;
+    left: 565px;
+    top: 250px;
+    background-color: #5190f4;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+.btn-copy {
+    background-color: white;
+    color: blue;
+}
+
+.btn-clear {
+    background-color: white;
+    color: blue;
+}

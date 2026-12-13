@@ -25,4 +25,8 @@ My Idea was to make a website who can turn long texts into morse code in seconds
 
 # Preview
 
-For watching the preview demo, go to -
+For watching the preview demo, go to - https://tanzil-alam.github.io/Morse-Generator/
+
+# Image
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1ee01e6c-e2df-45bd-af0d-36df7f73915d" />

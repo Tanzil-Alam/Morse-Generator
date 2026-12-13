@@ -78,3 +78,25 @@ function toMorse(text) {
 textInput.addEventListener("input", () => {
     outputBox.textContent = toMorse(textInput.value);
 });
+const copyBtn = document.querySelector(".btn-copy");
+
+copyBtn.addEventListener("click", async () => {
+    const morseText = outputBox.textContent.trim();
+    if (!morseText) return;
+
+    try {
+        await navigator.clipboard.writeText(morseText);
+        const originalLabel = copyBtn.textContent;
+        copyBtn.textContent = "COPIED!";
+        setTimeout(() => {
+            copyBtn.textContent = originalLabel;
+        }, 1200);
+    } catch {
+        const textarea = document.createElement("textarea");
+        textarea.value = morseText;
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand("copy");
+        document.body.removeChild(textarea);
+    }
+});

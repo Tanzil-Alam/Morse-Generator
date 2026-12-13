@@ -100,3 +100,10 @@ copyBtn.addEventListener("click", async () => {
         document.body.removeChild(textarea);
     }
 });
+const clearBtn = document.querySelector(".btn-clear");
+
+clearBtn.addEventListener("click", () => {
+    textInput.value = "";
+    outputBox.textContent = "";
+    textInput.focus();
+});
